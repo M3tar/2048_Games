@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2048小游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 开场白容器 -->
+    <div class="intro-overlay">
+        <div class="intro-content">
+            <h1 class="intro-title">欢迎来到2048游戏!</h1>
+            <p class="intro-message">准备好挑战你的大脑了吗？</p>
+            <p class="intro-message">通过合并相同数字的方块，努力创造出2048方块！</p>
+            <button class="start-button">开始游戏</button>
+        </div>
+    </div>
+    
+    <!-- 烟花特效容器 -->
+    <div class="fireworks-container"></div>
+    
+    <div class="container">
+        <h1 class="title">2048</h1>
+        <div class="scores-container">
+            <div class="score-container">
+                <div class="score-title">分数</div>
+                <div class="score-value">0</div>
+            </div>
+            <div class="best-container">
+                <div class="score-title">最高分</div>
+                <div class="best-value">0</div>
+            </div>
+        </div>
+        
+        <div class="game-intro">
+            <p>合并数字方块，得到<strong>2048</strong>方块！</p>
+        </div>
+        
+        <div class="game-container">
+            <div class="game-message">
+                <p></p>
+                <div class="lower">
+                    <a class="keep-playing-button">继续挑战</a>
+                    <a class="retry-button">重新开始</a>
+                </div>
+            </div>
+            
+            <div class="grid-container">
+                <div class="grid-row">
+                    <div class="grid-cell"></div>
+                    <div class="grid-cell"></div>
+                    <div class="grid-cell"></div>
+                    <div class="grid-cell"></div>
+                </div>
+                <div class="grid-row">
+                    <div class="grid-cell"></div>
+                    <div class="grid-cell"></div>
+                    <div class="grid-cell"></div>
+                    <div class="grid-cell"></div>
+                </div>
+                <div class="grid-row">
+                    <div class="grid-cell"></div>
+                    <div class="grid-cell"></div>
+                    <div class="grid-cell"></div>
+                    <div class="grid-cell"></div>
+                </div>
+                <div class="grid-row">
+                    <div class="grid-cell"></div>
+                    <div class="grid-cell"></div>
+                    <div class="grid-cell"></div>
+                    <div class="grid-cell"></div>
+                </div>
+            </div>
+            
+            <div class="tile-container"></div>
+        </div>
+        
+        <div class="game-controls">
+            <button class="restart-button">重新开始</button>
+            <button class="undo-button">撤销一步</button>
+        </div>
+        
+        <!-- 虚拟方向键 (移动端) -->
+        <div class="mobile-controls">
+            <button class="up-button">↑</button>
+            <div class="middle-row">
+                <button class="left-button">←</button>
+                <button class="down-button">↓</button>
+                <button class="right-button">→</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
